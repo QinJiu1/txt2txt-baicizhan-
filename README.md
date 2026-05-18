@@ -20,10 +20,6 @@
 clean_words.bat input_file.txt [output_file.txt]
 ```
 
-**示例：**
-```batch
-clean_words.bat words.txt cleaned_words.txt
-```
 
 运行后会提示输入每个输出文件的单词数量：
 - 输入 `500` 可将 3000 个单词分成 6 个文件，每个文件 500 个单词
@@ -35,10 +31,6 @@ clean_words.bat words.txt cleaned_words.txt
 powershell -ExecutionPolicy Bypass -File clean_words.ps1 input_file.txt output_file.txt [words_per_file]
 ```
 
-**示例：**
-```powershell
-powershell -ExecutionPolicy Bypass -File clean_words.ps1 words.txt cleaned_words.txt 500
-```
 
 ## 参数说明
 
@@ -53,7 +45,6 @@ powershell -ExecutionPolicy Bypass -File clean_words.ps1 words.txt cleaned_words
 ```
 ├── clean_words.ps1    # PowerShell 清洗脚本
 ├── clean_words.bat    # 批处理包装器，方便执行
-├── 新建 文本文档.txt    # 示例输入词汇列表（约 3500 个单词）
 └── cleaned_*.txt      # 生成的输出文件
 ```
 
@@ -90,4 +81,5 @@ mosquito, forbid, expand
 
 ## 许可
 
-本项目仅供个人使用。
+作者保留对改文件的所有版权。
+如未经作者授权，本项目仅供个人使用。
